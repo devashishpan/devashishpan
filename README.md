@@ -20,9 +20,9 @@ I'm a Computer Science engineer focused on **backend systems, full-stack web dev
 ---
 
 ### Connect
-- **LinkedIn:** [https://in.linkedin.com/in/dk09]
+- **LinkedIn:** [Devashish Kumar Pan](https://in.linkedin.com/in/dk09)
 - **Portfolio / Blog:** [IN work]
-- **Email:** [dk1998rpl@gmail.com]
+- **Email:** [Gmail](dk1998rpl@gmail.com)
 
 <!--
 **devashishpan/devashishpan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
