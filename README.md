@@ -1,4 +1,28 @@
-### Hi there 👋 😁 👋
+### Hi, I'm Devashish 👋
+
+I'm a Computer Science engineer focused on **backend systems, full-stack web development, data science, and local AI/LLM workflows**. I enjoy building modular, resource-efficient software—from REST APIs and cloud infrastructure to retrieval-augmented generation (RAG) pipelines running on constrained local hardware.
+
+---
+
+### Core Tech Stack
+- **Languages:** Python, Java, C, JavaScript / TypeScript, SQL, Bash
+- **Backend & Web:** FastAPI, Node.js, React.js, Astro.js, Maven, REST APIs
+- **AI & Data:** Local LLM Inference (LM Studio / llama.cpp), RAG Pipelines, Pandas, Scikit-Learn
+- **Cloud, DevOps & Tools:** AWS, Terraform, Ansible, Linux (WSL/Ubuntu), Git, GitHub Actions
+
+---
+
+### What I'm Currently Building
+- **Local RAG & Automated Research Workflows:** Designing low-VRAM Python pipelines for document indexing, local inference, and automated technical publishing.
+- **Full-Stack & Backend Systems:** Building production-ready APIs with automated test suites, structured development logs, and CI/CD pipelines.
+- **Technical Writing ([CachedBytes](https://www.patreon.com)):** Breaking down core computer science and software engineering concepts into concise, practical guides.
+
+---
+
+### Connect
+- **LinkedIn:** [Add your LinkedIn URL]
+- **Portfolio / Blog:** [Add your site URL once deployed]
+- **Email:** [your.email@example.com]
 
 <!--
 **devashishpan/devashishpan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
