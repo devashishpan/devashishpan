@@ -6,7 +6,7 @@ I'm a Computer Science engineer focused on **backend systems, full-stack web dev
 
 ### Core Tech Stack
 - **Languages:** Python, Java, C, JavaScript / TypeScript, SQL, Bash
-- **Backend & Web:** FastAPI, Node.js, React.js, Astro.js, Maven, REST APIs
+- **Backend & Web:** FastAPI, Node.js, React.js, Astro.js, REST APIs, Django
 - **AI & Data:** Local LLM Inference (LM Studio / llama.cpp), RAG Pipelines, Pandas, Scikit-Learn
 - **Cloud, DevOps & Tools:** AWS, Terraform, Ansible, Linux (WSL/Ubuntu), Git, GitHub Actions
 
@@ -20,9 +20,9 @@ I'm a Computer Science engineer focused on **backend systems, full-stack web dev
 ---
 
 ### Connect
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Portfolio / Blog:** [Add your site URL once deployed]
-- **Email:** [your.email@example.com]
+- **LinkedIn:** [https://in.linkedin.com/in/dk09]
+- **Portfolio / Blog:** [IN work]
+- **Email:** [dk1998rpl@gmail.com]
 
 <!--
 **devashishpan/devashishpan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
